@@ -212,6 +212,6 @@ class EventSeeder extends Seeder
             Event::create($eventData);
         }
 
-        $this->command->info('✅ ' . count($events) . ' événements créés avec succès !');
+        $this->command->info('&#9989; ' . count($events) . ' événements créés avec succès !');
     }
 }

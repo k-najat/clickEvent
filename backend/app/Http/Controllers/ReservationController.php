@@ -80,7 +80,7 @@ class ReservationController extends Controller
             \App\Models\Notification::create([
                 'user_id' => $user->id,
                 'type'    => 'loyalty_card_used',
-                'title'   => '💳 Carte de Fidélité utilisée',
+                'title'   => '&#128179; Carte de Fidélité utilisée',
                 'message' => "Votre carte de fidélité {$user->loyaltyCard->card_number} a été utilisée pour réserver \"{$event->title}\".",
                 'data'    => ['reservation_id' => $reservation->id],
             ]);
@@ -89,7 +89,7 @@ class ReservationController extends Controller
             \App\Models\Notification::create([
                 'user_id' => $user->id,
                 'type'    => 'loyalty_discount_applied',
-                'title'   => '✨ Réduction de 70% appliquée !',
+                'title'   => '&#10024; Réduction de 70% appliquée !',
                 'message' => "Une réduction de 70% a été appliquée sur votre réservation pour \"{$event->title}\".",
                 'data'    => ['reservation_id' => $reservation->id],
             ]);

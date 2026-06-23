@@ -211,7 +211,7 @@ class RecommendationController extends Controller
                 $notification = Notification::create([
                     'user_id' => $user->id,
                     'type'    => 'loyalty_card',
-                    'title'   => '🎉 Carte de Fidélité VIP obtenue !',
+                    'title'   => '&#127881; Carte de Fidélité VIP obtenue !',
                     'message' => 'Félicitations ! Vous avez participé à 3 événements. Vous avez gagné une Carte de Fidélité.',
                     'data'    => ['action' => 'view_loyalty_card', 'card_number' => $cardNumber],
                 ]);
@@ -233,7 +233,7 @@ class RecommendationController extends Controller
             $notification = Notification::create([
                 'user_id' => $userId,
                 'type'    => 'recommendation',
-                'title'   => '✨ Nouvelles recommandations !',
+                'title'   => '&#10024; Nouvelles recommandations !',
                 'message' => "Basé sur vos {$count} participations, nous avons mis à jour vos recommandations.",
                 'data'    => ['action' => 'view_recommendations'],
             ]);
@@ -260,7 +260,7 @@ class RecommendationController extends Controller
             $notification = Notification::create([
                 'user_id' => $userId,
                 'type'    => 'new_event',
-                'title'   => '🆕 Nouvel événement pour vous !',
+                'title'   => '&#127344; Nouvel événement pour vous !',
                 'message' => "\"{$event->title}\" vient d'être ajouté dans {$event->categorie}, une catégorie que vous aimez.",
                 'data'    => ['event_id' => $event->id, 'action' => 'view_event'],
             ]);
