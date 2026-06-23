@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #F8FAFF;
+  color: #1A1A2E;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #1A73E8;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 20px rgba(26,115,232,0.30);
+}
+.btn-primary:hover { background-color: #1557B0; transform: translateY(-1px); }
+.btn-primary:active { transform: scale(0.97); }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 2px solid #1A73E8;
+  color: #1A73E8;
+  padding: 0.55rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: #1A73E8; color: white; }
+
+.card {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 24px rgba(26,115,232,0.10);
+  transition: all 0.3s;
+  overflow: hidden;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(26,115,232,0.18); }
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1A1A2E;
+  position: relative;
+  display: inline-block;
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 3rem;
+  height: 3px;
+  background: #FFC107;
+  border-radius: 999px;
+}
+
+/* backward compat */
+.vibe-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; background-color: #1A73E8; color: white; padding: 0.6rem 1.5rem; border-radius: 9999px; font-weight: 600; font-size: 0.9rem; border: none; cursor: pointer; transition: all 0.2s; box-shadow: 0 4px 20px rgba(26,115,232,0.30); }
+.vibe-btn-primary:hover { background-color: #1557B0; }
+.vibe-btn-outline { display: inline-flex; align-items: center; border: 2px solid #1A73E8; color: #1A73E8; padding: 0.55rem 1.5rem; border-radius: 9999px; font-weight: 600; background: transparent; cursor: pointer; transition: all 0.2s; }
+.vibe-card { background: white; border-radius: 1.5rem; box-shadow: 0 4px 24px rgba(26,115,232,0.10); transition: all 0.3s; overflow: hidden; }
